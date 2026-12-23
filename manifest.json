@@ -1,0 +1,9 @@
+{
+  "name": "운전면허 기능시험 체크리스트",
+  "short_name": "기능시험 체크",
+  "description": "1·2종 보통 장내기능 ①~⑨단계 체크와 감점·실격 기준을 한눈에!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#111214"
+}
